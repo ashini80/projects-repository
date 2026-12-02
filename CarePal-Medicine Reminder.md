@@ -83,18 +83,6 @@ Home-screen installation does not provide offline operation. The dedicated Fireb
 
 CarePal - Medicine Reminder supports routine tracking; it is not a substitute for advice from a doctor or pharmacist.
 
-## Technology
-
-- React 19 and TypeScript.
-- TanStack Start and TanStack Router for application pages and authenticated server functions.
-- TanStack Query for account data and cache management.
-- Vite for development and builds.
-- Tailwind CSS v4, shared UI controls, and Lucide icons.
-- Lovable Cloud for authentication and private database storage.
-- PostgreSQL routines for timezone-aware scheduling, response logs, and reports.
-- Firebase Cloud Messaging for phone notifications.
-- Lovable AI Gateway for prescription extraction.
-
 Automated tests cover account flows, scheduling rules, reminder behavior, deletion, and prescription-to-routine conversion. Device-specific push delivery must also be tested on a real phone.
 
 ## Configuration and publishing
